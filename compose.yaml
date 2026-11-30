@@ -1,0 +1,17 @@
+services:
+  node1-phone:
+    build: .
+    ports:
+      - "8001:5000"
+  node2-pc:
+    build: .
+    ports:
+      - "8002:5000"
+  node3-pad:
+    build: .
+    ports:
+      - "8003:5000"
+  node4-edge:
+    build: .
+    ports:
+      - "8004:5000"
